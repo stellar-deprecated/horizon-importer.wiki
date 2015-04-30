@@ -4,7 +4,7 @@
 
 _The theme is still TBD and suggestions are welcome_.
 
-We've created [this Wiki page](URL) where you can ideate in advance of the hack day, and begin to form teams.  
+We've created [this Wiki page](https://github.com/stellar/horizon/wiki/May-22%2C-2015) where you can ideate in advance of the hack day, and begin to form teams.  
 
 
 ####Program
