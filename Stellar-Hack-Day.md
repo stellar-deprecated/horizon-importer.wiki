@@ -1,10 +1,10 @@
-###Stellar Hack Day - Friday, May 22, 2015
+###Stellar Hack Day - Friday, June 5, 2015
 
 ####Theme and Teams
 
 _Make users more secure - new methods to prevent phishing attacks and account break-ins._
 
-We've created [this Wiki page](https://github.com/stellar/horizon/wiki/May-22%2C-2015) where you can ideate in advance of the hack day, and begin to form teams.  
+We've created [this Wiki page](https://github.com/stellar/horizon/wiki/Jun-5%2C-2015) where you can ideate in advance of the hack day, and begin to form teams.  
 
 
 ####Program
