@@ -2,7 +2,9 @@
 
 ####Theme and Teams
 
-_Make users more secure - new methods to prevent phishing attacks and account break-ins._
+**Make users more secure - new methods to prevent phishing attacks and account theft.** 
+
+_Note: You are not required to stay on-theme. You are required to have fun_.
 
 We've created [this Wiki page](https://github.com/stellar/horizon/wiki/Jun-5%2C-2015) where you can ideate in advance of the hack day, and begin to form teams.  
 
