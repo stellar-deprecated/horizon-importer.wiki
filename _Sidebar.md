@@ -1,5 +1,5 @@
 * [[Home]]
 
 * [[Stellar Hack Day]]
-  * [[May 22, 2015]]
+  * [[Jun 5, 2015]]
 
