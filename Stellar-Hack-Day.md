@@ -11,7 +11,7 @@ We've created [this Wiki page](https://github.com/stellar/horizon/wiki/Jun-5%2C-
 
 ####Program
 
-8:30 am - Breakfast and Coffee
+8:30 am - Breakfast and Coffee // with demos from our remote hackers in far-away time zones.
 
 9:00am - Kick off with a “stand up” where teams describe their project idea, and make any requests for assistance
 
