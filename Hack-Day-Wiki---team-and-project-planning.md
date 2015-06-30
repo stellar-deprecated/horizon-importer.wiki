@@ -8,6 +8,16 @@ Create new project-specific pages as needed.
 
 Make users more secure - new methods to prevent phishing attacks and account theft.
 
+####Teams
+
+Use this section to form teams.  Write your name and what you'd like to work on. Include a way for others to reach you, such as on IRC or Slack. 
+
+Scott Fleckenstein - [Stellar Vault](https://github.com/stellar/hackday-stellar-vault) (server side) - scott@stellar.org
+
+Bartek Nowotarski - [SMS Client](https://github.com/stellar/stellar-sms-client) - @bartek in Stellar #dev chat (slack.stellar.org)
+
+Andrew Rogers - Java Library ([base](https://github.com/stellar/java-stellar-base) and [wallet](https://github.com/stellar/stellar-wallet-java-sdk)) - @andrew in Stellar #dev chat (slack.stellar.org)
+
 ###Project Ideas
 
 _Add your project ideas here_
@@ -79,11 +89,8 @@ Another tactic is to **heighten awareness of threats**.  “Low threat awareness
 
 **Strengthen the security controls of the websites**, applications and email systems of the organisation e.g. using technological solutions such as SSL, two-factor authentication, digital certificates, firewalls, anti-virus solutions, enhancing fraud monitoring or reporting mechanisms and so on.  We could add an EV Certificate for the client.
 
-Strengthen the operational controls such as setting a lower limit on the maximum amount of transaction or fund transfer per day or pre-registration before authorised to perform certain types of online transactions via Internet. Require a pin to delete/merge an account or drain its balance to the minimum.
+Strengthen the operational controls such as setting a lower limit on the maximum amount of transaction or fund transfer per day or pre-registration before authorized to perform certain types of online transactions via Internet. Require a pin to delete/merge an account or drain its balance to the minimum.
 
-####Teams
 
-Use this section to form teams.  Write your name and what you'd like to work on. Include a way for others to reach you, such as on IRC or Slack. 
 
-Scott Fleckenstein - Stellar Vault (server side) - scott@stellar.org
 
