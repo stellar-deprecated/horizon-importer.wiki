@@ -1,5 +1,5 @@
 * [[Home]]
 
 * [[Stellar Hack Day]]
-  * [[Jun 5, 2015]]
+  * [[Hack Day Wiki - team and project planning]]
 
