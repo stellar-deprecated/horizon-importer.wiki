@@ -2,7 +2,7 @@
 
 ####Theme
 
-**Make users more secure - new methods to prevent phishing attacks and account theft.** 
+**Securing the next billion - new methods to make payments and account access more secure.** 
 <ul>
 <li>You are not required to stay on-theme. You are required to have fun.</li>
 <li>This theme is extended from the first hack day so that folks can continue to work on the projects they started in June.</li>
