@@ -10,7 +10,7 @@
 
 ####Teams
 
-We've created [this Wiki page](https://github.com/stellar/horizon/wiki/Jun-5%2C-2015) where you can ideate in advance of the hack day, and begin to form teams.
+We've created [this Wiki page](https://github.com/stellar/horizon/wiki/Hack-Day-Wiki---team-and-project-planning) where you can ideate in advance of the hack day, and begin to form teams.
 
 * If you are joining hack day for the first time, consider joining one of the existing projects: [SMS client](https://github.com/stellar/stellar-sms-client) or [Stellar Vault](https://github.com/stellar/hackday-stellar-vault) are both good options for collaboration.   
 
